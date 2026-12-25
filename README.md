@@ -1,40 +1,19 @@
-# Isaac Olorode
+# “Could AI do this?” I’m who you ask.
 
-I came from finance. Now I build the systems businesses run on.
+I’m not a developer. I came from finance, and I can read a little JavaScript. I build with AI, so judge me on what I’ve built.
 
-I started in finance and built my AI and automation skills on top of it. I build reporting workflows, reconciliation systems, and the tools operations teams run on. Working remotely from Lagos.
+On the morning of a wedding, guests keep ringing the couple from the road: “how do I get to the hall?” I built an app where one link shows each guest every turn, all the way to the gate. It’s the kind of product that normally takes a team, and 33 days after I started, a real wedding used it: **[theUsherApp](https://theusherapp.com)**.
 
-**[isaac.aperio.finance](https://isaac.aperio.finance)** · [LinkedIn](https://linkedin.com/in/isaacolorode) · [Aperio Finance](https://aperio.finance)
+At month end, a finance analyst stays in the office writing the deck that says why the numbers moved. I built a tool that writes it from the month they upload, and 14 professional analysts pay for it every month: **[Aperio FP&A](https://fpna.aperio.finance)**.
 
-## Live products
+I don’t take AI at its word. In finance, nobody approves their own payment, so the AI that builds a thing here never signs it off. And I break my own app on purpose, to see if the tests notice.
 
-| Product | What it does |
-| --- | --- |
-| [Aperio FP&A](https://fpna.aperio.finance) | Variance analysis, anomaly detection, forecasts, board-style briefs and finance Q&A from uploaded financial data |
-| [Multi-Entity Validator](https://validator.aperio.finance) | Checks trial balances from several entities for mapping, currency and intercompany problems before consolidation |
-| [AI Spend CFO](https://ai-spend-cfo.vercel.app) | Budget variance, forecasts and a control memo for AI spend ([code](https://github.com/Wammiri/ai-spend-cfo)) |
-| [CISSP Practice Exam App](https://cissp-practice-app.vercel.app) | 1,000 original practice questions in ten exam-weighted tests ([code](https://github.com/Wammiri/cissp-practice-app)) |
+The rest of what I’ve built, and how I work, is at **[isaac.aperio.finance](https://isaac.aperio.finance)**. If there’s a job in your company you’ve wondered about, one task or the whole process, send it to me: [isaac@aperio.finance](mailto:isaac@aperio.finance)
 
-## Claude Code skills
+## Code you can open
 
-- [Skills](https://github.com/Wammiri/Skills): public agent skills, starting with a resume builder that typesets finance-style PDFs
-
-## Landing pages
-
-Four concept pages for fictional brands, each with one job.
-
-- [Foundations](https://github.com/Wammiri/landing-01-foundations): lead capture
-- [Cambr](https://github.com/Wammiri/landing-02-cambr): free trial
-- [Market Clarity Live](https://github.com/Wammiri/landing-03-market-clarity): webinar registration
-- [Tally](https://github.com/Wammiri/landing-04-tally): waitlist
-
-## Financial models and analysis
-
-- [Marketplace Revenue Model](https://github.com/Wammiri/Marketplace-Revenue-Model-Template): a 48-month model for commission-based marketplaces
-- [Monthly SaaS Financial Model](https://github.com/Wammiri/monthly-saas-financial-model): recurring revenue, burn and runway
-- [Finance Dashboard for Creative Businesses](https://github.com/Wammiri/Finance-Dashboard-for-Creative-Businesses): cash, income, expenses and project budgets
-- [Tesla vs NVIDIA](https://github.com/Wammiri/TESLA-NVIDIA-Stock-Analysis-5Y): five years of return and risk in Python
-
-## Tools I use
-
-TypeScript, React, Next.js, Python, FastAPI, PostgreSQL, Supabase, Google Apps Script, the Claude API, Excel and Google Sheets.
+- [AI Spend CFO](https://github.com/Wammiri/ai-spend-cfo): shows a finance lead where the money spent on AI is going, against the budget ([try it](https://ai-spend-cfo.vercel.app))
+- [CISSP practice app](https://github.com/Wammiri/cissp-practice-app): 1,000 original exam questions, with every answer explained ([try it](https://cissp-practice-app.vercel.app))
+- [Skills](https://github.com/Wammiri/Skills): instructions I wrote for Claude, starting with one that typesets a finance CV
+- [Marketplace revenue model](https://github.com/Wammiri/Marketplace-Revenue-Model-Template): 48 months of a commission business, in Google Sheets
+- [SaaS financial model](https://github.com/Wammiri/monthly-saas-financial-model): revenue, burn and runway, in Excel
