@@ -1,14 +1,12 @@
-# “Could AI do this?” I’m who you ask.
+# Isaac Olorode
 
-I’m not a developer. I came from finance, and I can read a little JavaScript. I build with AI, so judge me on what I’ve built.
+I came to software from finance, and I build with AI. It writes the code, I decide what the code should do, and I break my own app on purpose to see if the tests notice.
 
-On the morning of a wedding, guests keep ringing the couple from the road: “how do I get to the hall?” I built an app where one link shows each guest every turn, all the way to the gate. It’s the kind of product that normally takes a team, and 33 days after I started, a real wedding used it: **[theUsherApp](https://theusherapp.com)**.
+**[theUsherApp](https://theusherapp.com)** gets wedding guests to the right gate. Somebody drives the road once with their phone filming, and each guest gets the turns as one link, with nothing to install.
 
-At month end, a finance analyst stays in the office writing the deck that says why the numbers moved. I built a tool that writes it from the month they upload, and 14 professional analysts pay for it every month: **[Aperio FP&A](https://fpna.aperio.finance)**.
+**[Aperio FP&A](https://fpna.aperio.finance)** is for finance analysts. They upload the month, and it explains what went over budget and drafts the board brief.
 
-I don’t take AI at its word. In finance, nobody approves their own payment, so the AI that builds a thing here never signs it off. And I break my own app on purpose, to see if the tests notice.
-
-The rest of what I’ve built, and how I work, is at **[isaac.aperio.finance](https://isaac.aperio.finance)**. If there’s a job in your company you’ve wondered about, one task or the whole process, send it to me: [isaac@aperio.finance](mailto:isaac@aperio.finance)
+More of my work is on [my site](https://isaac.aperio.finance).
 
 ## Code you can open
 
